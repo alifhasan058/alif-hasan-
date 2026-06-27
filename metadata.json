@@ -1,0 +1,6 @@
+{
+  "name": "Glowy Waves Hero",
+  "description": "An immersive, reactive canvas-based glowy waves hero section with dynamic theme compatibility, elegant typography, and responsive animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
